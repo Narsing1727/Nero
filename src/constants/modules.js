@@ -1,0 +1,18 @@
+export const modules = [
+  { id: 1, label: 'BOQ' },
+  { id: 2, label: 'Tender' },
+  { id: 3, label: 'BIM' },
+  { id: 4, label: 'Site Diary' },
+  { id: 5, label: 'Labour' },
+  { id: 6, label: 'Material' },
+  { id: 7, label: 'IS Code' },
+  { id: 8, label: 'Structural' },
+  { id: 9, label: 'Drawing' },
+  { id: 10, label: 'Inspection' },
+  { id: 11, label: 'Payment' },
+  { id: 12, label: 'Flood' },
+  { id: 13, label: 'Soil' },
+  { id: 14, label: 'Gantt' },
+  { id: 15, label: 'Quantity' },
+  { id: 16, label: 'DPR' },
+];
